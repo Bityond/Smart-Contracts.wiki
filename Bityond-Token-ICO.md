@@ -1,6 +1,6 @@
 # How was the contract created?
 
-Via the POA Network's Crowdsale Wizard, available: wizard.poa.network
+Via the POA Network's Crowdsale Wizard, available: https://wizard.poa.network
 
 # Have the contracts been verified?
 
