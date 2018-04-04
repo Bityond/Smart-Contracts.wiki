@@ -6,7 +6,7 @@ Via the POA Network's Crowdsale Wizard, available: https://wizard.poa.network
 
 # Have the contracts been verified?
 
-All contracts have been verified in Etherscan.
+All contracts have been verified in Etherscan. The address will be shared after the crowdsale.
 
 # How can I participate in the Crowdsale?
 
