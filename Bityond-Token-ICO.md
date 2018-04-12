@@ -10,7 +10,7 @@ All contracts have been verified in Etherscan. The address will be shared after 
 
 # How can I participate in the Crowdsale?
 
-Go to https://bityond.com/ICO, signup and click in "invest". 
+Go to https://bityond.com/ICO
 
 # Is there KYC?
 
